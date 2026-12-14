@@ -1,88 +1,53 @@
-<div align="center">
-<img src="https://raw.githubusercontent.com/gist/anthonyjdella/3531d33099ee6eb896cfd56b492fac10/raw/da3cf4eb60f2f24f017162d35dea40fe2c4e92c0/hello.gif" align="center" style="width: 100%" />
-</div>  
-  
+<h1 align="center">Hi, I'm Tomás 👋</h1>
 
-### <div align="center">I'm Tomisanhues2, a full-time freelance developer 👨‍💻 working remotely 🚀</div>  
-  
+<p align="center">
+  <b>Tech Lead · Backend & Data Platforms · Cloud (AWS)</b><br/>
+  I design backend systems and data platforms, and lead the teams that build them.
+</p>
 
-- 🔭 I’m currently working on **Minecraft Plugin Development** ⛏️  
-  
+<p align="center">
+  <a href="https://www.linkedin.com/in/tomas-sanhueza-m/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</p>
 
-- 🎓 I have completed **Udacity Nanodegree C++**  
-  
+---
 
-- 🎓 I am a **Systems Engineering Graduate**  
-  
+### About me
 
-<br/> 
+- 🧭 I lead engineering teams working on large-scale customer data platforms.
+- 🏗️ I like the hard parts of backend work: data modeling, identity resolution, encryption and keeping systems fast under load.
+- ☁️ Most of my work runs on AWS: serverless, data pipelines and event-driven services.
+- 🚀 On the side I build SaaS products end to end, from the API to the mobile app.
+- 🌎 Fully bilingual in English and Spanish.
 
-# Showcase Projects #
+### Tech stack
 
-- **UltraStorage-Premium**: The best infinite storage + chunk collection system out there. 100% customizability, upgrades, auto-sell and more. [builtbybit.com](https://builtbybit.com/resources/ultrastorage-ultimate-storage-manager.27642/) | [spigotmc.org](https://www.spigotmc.org/resources/ultrastorage-%E2%9C%A8-infinite-storage-chunk-collector-autosell-holograms-and-more%E2%9C%A8.108836/)
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,python,nodejs,ts,java,postgres,mysql,mongodb,redis,dynamodb,docker,terraform,githubactions,react,nextjs,linux&perline=9" alt="Tech stack"/>
+</p>
 
-- **UltraStorage-Free**: The trial version of UltraStorage-Premium. See all that it has to offer before you purchase! [spigotmc.org](https://www.spigotmc.org/resources/ultrastorage-free-ultimited-storage-chunk-collector-autosell-holograms-and-more%E2%9C%A8.108815/)
+**Also:** Glue · Lambda · Step Functions · Lake Formation · BigQuery · dbt · Salesforce · Dynamics 365 · CI/CD
 
-- **Better Prefix**: Best prefix manager out there!. 37.000+ Downloads. [spigotmc.org](https://www.spigotmc.org/resources/betterprefix.18096/)
+### Open-source and side projects
 
-- **UltraStorage-Docs**: WIP docs for UltraStorage with detailed information, constantly updated! [gitbook.com](https://tsans-plugins.gitbook.io/ultrastorage-wiki/)
+Before moving into data platforms, I spent a few years building plugins for large Minecraft servers. Some of them are still public:
 
-- **PrivateMines-Revamped**: Quick on-the-fly private mine plugin, 100% tested 1.19.3. no bugs, made under 6 hours. Will soon be converted into premium-quality resource with same high standards as UltraStorage. [github.com](https://github.com/tomisanhues2/PrivateMines-Revamped)
+| Project | What it does |
+| --- | --- |
+| **[UltraStorage](https://www.spigotmc.org/resources/ultrastorage-%E2%9C%A8-infinite-storage-chunk-collector-autosell-holograms-and-more%E2%9C%A8.108836/)** | Infinite storage and chunk collection system with upgrades, auto-sell and full configuration. Free trial version [here](https://www.spigotmc.org/resources/ultrastorage-free-ultimited-storage-chunk-collector-autosell-holograms-and-more%E2%9C%A8.108815/), docs [here](https://tsans-plugins.gitbook.io/ultrastorage-wiki/). |
+| **[BetterPrefix](https://www.spigotmc.org/resources/betterprefix.18096/)** | Prefix manager for Minecraft servers. 37,000+ downloads. |
+| **[PrivateMines-Revamped](https://github.com/tomisanhues2/PrivateMines-Revamped)** | Lightweight private mines plugin. |
 
+<details>
+<summary>Older projects</summary>
 
-## Old Projects ##
+- **UltimateChest:** infinite storage with chunk collection, upgrades, GUI and auto-sell.
+- **StreamerSplitter:** subdomain registration and donation hooks for streamer communities.
+- **RoleplayCore:** core plugin for roleplay servers (medics, police, down system).
+- **RoleplayVolleyball:** volleyball inside Minecraft.
+- **SkyblockCore:** custom Skyblock core.
 
+</details>
 
-  
-- **UltimateChest**: Infinite storage with chunk collection, upgrades, GUI, auto-sell and more.
+---
 
-- **StreamerSplitter**: Allows subdomain registration and donation hook to store players which donate from a streamers subdomain.
-  
-- **RoleplayVolleyball**: Volleyball in minecraft, exactly how you might think.
-
-- **RoleplayCore**: Core plugin for roleplay server, medics, police, down system and more.
-  
-- **SkyblockCore**: Skyblock custom core plugin.
-
-
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-### Frontend  
-<div align="center">  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://wordpress.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/wordpress.png" alt="WordPress" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="33%">
-
-
-
-### Backend  
-<div align="center">  
-<a href="https://www.cplusplus.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" height="50" /></a>  
-<a href="https://www.php.net/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/csharp-original.svg" alt="C#" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<a href="https://www.java.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="33%">
-
-
-
-### DevOps  
-<div align="center">  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-</div>
-
-</td></tr></table>
-----
+<p align="center"><i>Always happy to talk about data platforms, backend architecture or leading engineering teams.</i></p>
