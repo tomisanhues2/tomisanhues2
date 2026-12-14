@@ -4,11 +4,6 @@
   <b>Tech Lead · Backend & Data Platforms · Cloud (AWS)</b><br/>
   I design backend systems and data platforms, and lead the teams that build them.
 </p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/tomas-sanhueza-m/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
-
 ---
 
 ### About me
